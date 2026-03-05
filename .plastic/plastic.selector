@@ -1,0 +1,4 @@
+repository "Tugas Scriptable Object/Tugas Scriptable Object@1375630874070@cloud"
+  path "/"
+    br "/main"
+    co "/main"
